@@ -10,3 +10,6 @@
 [submodule "MusicNerdSkills"]
 	path = MusicNerdSkills
 	url = https://github.com/xdjs/MusicNerdSkills.git
+[submodule "MusicNerdDatabase"]
+	path = MusicNerdDatabase
+	url = https://github.com/xdjs/MusicNerdDatabase.git
